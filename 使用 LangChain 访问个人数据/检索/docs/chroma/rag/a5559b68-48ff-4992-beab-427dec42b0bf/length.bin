@@ -1,0 +1,1 @@
+invalid type: string "D:\\LLM\\PythonProject\\使用 LangChain 访问个人数据\\向量数据库与词向量\\docs\\matplotlib\\第三回：布局格式定方圆 — fantastic-matplotlib.pdf", expected i64oolean�� 签\nplt.rcParams['axes.unicode_minus'] = False   # 用 来 正 常 显 示 负 号\n⼀、⼦图\n1. 使⽤  plt.subplots 绘制均匀状态下的⼦图\nandom.rand(len(patches))\n���
